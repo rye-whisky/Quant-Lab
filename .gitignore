@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/quant_lab*/
+output/
+
+# Python
+.venv/
+venv/
+env/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / Vite
+node_modules/
+web/node_modules/
+web/dist/
+web/.vite/
+*.tsbuildinfo
+
+# Local runtime data and logs
+data/quant_lab/
+logs/
+*.log
+
+# Unrelated local tool bundles
+tools/wewrite-main/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
